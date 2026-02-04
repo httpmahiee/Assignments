@@ -1,0 +1,73 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #e0e0e0;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* Common box styling */
+.box {
+  background-color: #f6f4dc;
+  border: 2px solid #6fa36f;
+  padding: 15px;
+}
+
+/* Header */
+.header {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  font-weight: bold;
+}
+
+/* Navigation */
+.nav {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  text-align: center;
+}
+
+.nav a {
+  margin: 0 40px;
+  font-weight: bold;
+  color: blue;
+  text-decoration: underline;
+}
+
+/* Sidebar */
+.sidebar {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  height: 60vh;
+}
+
+/* Content */
+.content {
+  grid-column-start: 2;
+  grid-column-end: 3;
+}
+
+/* Ads (below sidebar) */
+.ads {
+  grid-column-start: 1;
+  grid-column-end: 2;
+}
+
+/* Footer (below content) */
+.footer {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  text-align: center;
+}
